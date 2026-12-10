@@ -1,6 +1,6 @@
 # 👩🏻‍💻 João Paulo Fructuoso Agostino
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor FullStack`**
 
 Me chamo João Paulo Fructuoso Agostino, tenho 17 anos e sou do interior de São Paulo. Atualmente, estou cursando o ensino médio e me dedicando à formação como desenvolvedor Full-Stack.
 
